@@ -264,9 +264,3 @@ growing too, and the percentage plateaus rather than climbing indefinitely.
   document length or GPU will shift the exact numbers (see "Why the
   reduction differs by model size" above for why it does not scale
   linearly or indefinitely).
-
-## License
-
-No license file is included in this snapshot. If you plan to reuse this
-code, please check with the repository owner about licensing terms before
-doing so.
