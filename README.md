@@ -11,6 +11,10 @@ Unauthorized commercial use or redistribution is a violation of the license term
 
 ---
 
+Read the full deep-dive here: https://towardsdatascience.com/how-to-utilize-okf-efficiently-to-enable-knowledge-exchange-among-llms/
+
+---
+
 # OKF (Our Interpretation): Share Tokenized Knowledge Between LLM Agents Without Re-Tokenizing
 
 A worked example of an agent-to-agent hand-off built on top of Google Cloud's **[Open Knowledge Format (OKF)](https://cloud.google.com/blog/products/data-analytics/how-the-open-knowledge-format-can-improve-data-sharing)** skeleton -- a Markdown + YAML frontmatter convention -- extended here with one extra load-bearing field (`token_pointer`) so the hand-off can carry a pre-computed token-ID array instead of forcing the receiver to re-tokenize the same text. See "The OKF file format" below for exactly how this repo's required frontmatter fields diverge from Google's spec, and why. This repo implements the end-to-end idea as a 3-stage pipeline -- Qwen2.5-Coder-7B, 3B, and 1.5B-Instruct, each running as its own process on a single GPU -- and every number quoted below comes from an actual run of this code, not a projection.
